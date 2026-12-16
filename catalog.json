@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-16T23:41:29Z",
+  "updatedAt": "2026-12-16T23:54:06Z",
   "retiredNumbers": [],
   "albums": [],
   "songs": [
@@ -9,11 +9,11 @@
       "title": "الفبا",
       "singer": "هم‌آوا",
       "duration": 51.0,
-      "cover": "songs/9001/cover-v1.svg",
-      "url": "songs/9001/9001-v1.hamava",
-      "size": 1425282,
-      "sha256": "41c7a933e3f62bed40753d665fe380358e4124f66fbea2e8026ac05bcaf6e8c4",
-      "packageVersion": 1,
+      "cover": "songs/9001/cover-v2.svg",
+      "url": "songs/9001/9001-v2.hamava",
+      "size": 1425474,
+      "sha256": "42eb434b4628e0d3df7869021ecdfe175f7cfc97aef63e752ad6dae89dd59e12",
+      "packageVersion": 2,
       "formatVersion": 1
     }
   ]
